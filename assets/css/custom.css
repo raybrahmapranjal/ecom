@@ -1,0 +1,416 @@
+  /* Hero Container with Organic Background */
+.veg-hero-layout {
+    background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.7)), 
+                url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1974'); /* Fresh Veggies Background */
+    background-size: cover;
+    background-position: center;
+    padding: 120px 0;
+    color: #2d5a27; /* Dark Leafy Green */
+}
+
+/* Organic Badge */
+.veg-badge {
+    background-color: #e8f5e9;
+    color: #2d5a27;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 20px;
+    border: 1px solid #c8e6c9;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif; /* Or any elegant serif font */
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-title span {
+    color: #ff8a00; /* Carrot Orange */
+}
+
+.hero-subtitle {
+    color: #4a4a4a;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+/* The Search Bar */
+.hero-search-form {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 8px;
+    border-radius: 15px; /* Softer corners */
+    box-shadow: 0 15px 35px rgba(45, 90, 39, 0.15);
+    border: 2px solid #e0e0e0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.location-icon {
+    padding-left: 20px;
+    color: #ff8a00;
+}
+
+.hero-search-form input {
+    flex: 1;
+    border: none;
+    padding: 15px;
+    outline: none;
+    font-size: 16px;
+}
+
+.hero-search-form .search-btn {
+    background-color: #2d5a27;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Buttons */
+.hero-btn-group {
+    margin-top: 40px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.veg-btn-primary {
+    background-color: #ff8a00;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 12px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(255, 138, 0, 0.3);
+}
+
+.veg-btn-secondary {
+    background-color: white;
+    color: #2d5a27;
+    border: 2px solid #2d5a27;
+    padding: 15px 40px;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.veg-btn-primary:hover, .veg-btn-secondary:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .hero-title { font-size: 2.2rem; }
+    .hero-search-form { flex-direction: column; border-radius: 20px; }
+    .hero-search-form .search-btn { width: 100%; border-radius: 12px; }
+    .hero-btn-group { flex-direction: column; align-items: center; }
+    .veg-btn-primary, .veg-btn-secondary { width: 90%; }
+}
+
+
+/*products*/
+.quantity {
+margin-top: 10px;
+}
+
+.quantity input {
+width: 50px;
+padding: 5px;
+margin: 3px;
+border: 1px solid #ced4da;
+text-align: center;
+}
+
+.addtocart_btn { 
+color: white;
+padding: 7px 6px;
+border: none;
+cursor: pointer;
+}
+
+.addtocart_btn a {
+color: black;
+}
+
+.qty-box {
+display: flex;
+align-items: center;
+font-family: Lato, sans-serif;
+font-size: 16px;
+
+}
+
+.qty-box button {
+background-color: #ddd;
+border: none;
+padding: 7px 12px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.qty-box input {
+width: 70px;
+text-align: center;
+padding: 5px;
+margin: 0 5px;
+border: 1px solid #ced4da;
+}
+
+.qty-box button:focus, .qty-box input:focus {
+outline: none;
+}
+
+
+
+/* Add hover effect to the product box */
+.product-box {
+position: relative;
+transition: all 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.product-box .img-block img {
+transition: transform 0.3s ease; /* Smooth image zoom effect */
+}
+
+.product-box:hover {
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Adding shadow effect */
+transform: scale(1.05); /* Slightly zoom in the product box */
+}
+
+/* Image zoom effect */
+.product-box:hover .img-block img {
+transform: scale(1.1); /* Zoom in the image */
+}
+
+/* Cart details hover effect */
+.product-box:hover .cart-details {
+opacity: 1;
+visibility: visible;
+transition: opacity 0.3s ease;
+}
+
+/* Button hover effect */
+.product-box .cart-details a,
+.product-box .cart-details button {
+opacity: 1; /* Hidden by default */
+visibility: visible;
+transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.product-box:hover .cart-details a,
+.product-box:hover .cart-details button {
+opacity: 1; /* Visible on hover */
+visibility: visible;
+}
+
+/* Hover effect on product title */
+.product-box:hover .product-info h6 {
+color: #ff5e00; /* Change color of product name */
+}
+
+/* Select dropdown appearance on hover */
+.product-box:hover .select-dropdown select {
+border-color: #ff5e00; /* Change border color */
+}
+
+.product-box .qty-add-box button {
+transition: background-color 0.3s ease;
+padding-left: 20px;
+}
+
+.product-box:hover .qty-add-box button {
+background-color: #ff5e00 !important; /* Change background on hover */
+color: white !important;
+}
+
+.qty-add-box {
+padding-left: 20px;
+}
+
+.input-group {
+display: contents;
+}
+
+
+
+
+ /* Default styles */
+.product-box {
+    position: relative;
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.product-box .img-block img {
+    transition: transform 0.3s ease; /* Smooth image zoom effect */
+}
+
+.product-box:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Adding shadow effect */
+    transform: scale(1.05); /* Slightly zoom in the product box */
+}
+
+/* Image zoom effect */
+.product-box:hover .img-block img {
+    transform: scale(1.1); /* Zoom in the image */
+}
+
+/* Cart details hover effect */
+.product-box:hover .cart-details {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease;
+}
+
+/* Button hover effect */
+.product-box .cart-details a,
+.product-box .cart-details button {
+    opacity: 1; /* Hidden by default */
+    visibility: visible;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.product-box:hover .cart-details a,
+.product-box:hover .cart-details button {
+    opacity: 1; /* Visible on hover */
+    visibility: visible;
+}
+
+/* Hover effect on product title */
+.product-box:hover .product-info h6 {
+    color: #ff5e00; /* Change color of product name */
+}
+
+/* Select dropdown appearance on hover */
+.product-box:hover .select-dropdown select {
+    border-color: #ff5e00; /* Change border color */
+}
+
+.product-box .qty-add-box button {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button hover effect */
+.product-box:hover .qty-add-box button {
+    background-color: #ff5e00 !important; /* Change background on hover */
+    color: white !important;
+    transform: scale(1.05); /* Slightly scale the button */
+}
+
+/* Disable button when quantity is 0 */
+.product-box .qty-add-box button:disabled {
+    background-color: #ccc !important; /* Gray out the button */
+    color: #888 !important;
+    cursor: not-allowed; /* Show "not-allowed" cursor */
+}
+
+/* Add a tooltip when quantity is zero */
+.product-box .qty-add-box button:disabled::after {
+    content: "Please select quantity";
+    font-size: 12px;
+    color: #ff5e00;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
+
+/*SEARCH*/
+.search-input-wrapper {
+    position: relative;
+    display: flex;
+    flex-grow: 1;
+}
+
+/* 2. The Dropdown Container */
+.suggestions-dropdown {
+    position: absolute;
+    top: calc(100% + 5px); /* Small gap from input */
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.08);
+    z-index: 1000;
+    border-radius: 12px; /* Modern rounded corners */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    max-height: 350px;
+    overflow-y: auto;
+    
+    /* Animation Properties */
+    display: none;
+    opacity: 0;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    transform: translateY(10px);
+}
+
+/* When visible, slide up slightly */
+.suggestions-dropdown[style*="display: block"] {
+    transform: translateY(0);
+}
+
+/* 3. Individual Items */
+.suggestion-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #f8f9fa;
+    color: #444;
+    font-size: 15px;
+    transition: all 0.2s;
+}
+
+.suggestion-item i {
+    margin-right: 12px;
+    color: #999;
+    font-size: 13px;
+}
+
+.suggestion-item strong {
+    color: #28a745; /* Your theme green */
+    font-weight: 600;
+}
+
+.suggestion-item:hover {
+    background-color: #f1f8f4; /* Light green tint */
+}
+
+.suggestion-item:last-child {
+    border-bottom: none;
+}
+
+/* 4. No Result Styling */
+.no-result-item {
+    padding: 20px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+.no-result-item i {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #ccc;
+}
+
+/* 5. Custom Scrollbar for the dropdown */
+.suggestions-dropdown::-webkit-scrollbar {
+    width: 6px;
+}
+.suggestions-dropdown::-webkit-scrollbar-thumb {
+    background: #eee;
+    border-radius: 10px;
+}

@@ -1,0 +1,175 @@
+Array
+(
+    [address] => sadad
+)
+Array
+(
+    [checkout] => true
+    [address] => sadad
+    [landmark] => 
+    [town] => 
+    [state] => 
+    [pin] => 
+)
+Array
+(
+    [address] => sadad
+)
+Array
+(
+    [address] => sad, sad, sad, asd
+)
+Array
+(
+    [address] => sadad
+)
+Array
+(
+    [address] => sad, sad, sad, sad
+)
+Array
+(
+    [address] => sad, sad, sad, sad
+)
+POST Data: Array
+(
+    [checkout] => true
+    [address] => sadad
+    [landmark] => 
+    [town] => 
+    [state] => 
+    [pin] => 
+)
+
+POST Data: Array
+(
+    [checkout] => true
+    [address] => sad, sad, sad, sad
+    [landmark] => sad
+    [town] => sad
+    [state] => sad
+    [pin] => sad
+)
+
+POST Data: Array
+(
+    [checkout] => true
+    [address] => sadad
+    [landmark] => sad
+    [town] => sad
+    [state] => sad
+    [pin] => sad
+)
+
+POST Data: Array
+(
+    [checkout] => true
+    [address] => sad, sad, sad, sad
+    [landmark] => 
+    [town] => 
+    [state] => 
+    [pin] => 
+)
+
+POST Data: Array
+(
+    [checkout] => true
+    [address] => sad, sad, sad, sad
+    [landmark] => asd
+    [town] => sad
+    [state] => sad
+    [pin] => sad
+)
+
+POST Data: Array
+(
+    [address] => asd, sad, sad, sad
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [address] => asd, sad, sad, sad
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [default_address] => on
+    [use_default_address] => 1
+    [landmark] => sad
+    [town] => sad
+    [state] => sad
+    [pin] => sad
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [default_address] => asd, sad, sad, sad
+    [landmark] => 
+    [town] => 
+    [state] => 
+    [pin] => 
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [default_address] => asd, sad, sad, sad
+    [landmark] => 
+    [town] => 
+    [state] => 
+    [pin] => 
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [default_address] => asd, sad, sad, sad
+    [landmark] => 
+    [town] => 
+    [state] => 
+    [pin] => 
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [default_address] => asd, sad, sad, sad
+    [landmark] => 
+    [town] => 
+    [state] => 
+    [pin] => 
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [default_address] => undefined
+    [landmark] => sdf
+    [town] => sdf
+    [state] => sdf
+    [pin] => sdf
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [default_address] => undefined
+    [landmark] => sdf
+    [town] => sdf
+    [state] => sdf
+    [pin] => sdf
+)
+
+No checkout parameter found.
+POST Data: Array
+(
+    [default_address] => asd, sad, sad, sad
+    [landmark] => 
+    [town] => 
+    [state] => 
+    [pin] => 
+)
+
